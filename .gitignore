@@ -1,0 +1,17 @@
+# vscocde
+.vscode
+.claude
+
+# Key
+.env
+
+# pycache
+__pycache__
+
+# data
+backend/data/vector_db
+# backend/data/
+
+# AGENTS
+AGENTS.md
+CLAUDE.md
